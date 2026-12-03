@@ -10,3 +10,4 @@ A product designer in London, making complex products clear enough to trust. I b
 
 - **designer-to-builder**: my learning space for moving from Figma to working code, live at [designer-to-builder-psi.vercel.app](https://designer-to-builder-psi.vercel.app)
 - **files**: the documents linked from my portfolio
+- **estabeed-design-system**: design tokens, a contrast checker and a live demo for the Estabeed brand, live at [estabeed.github.io/estabeed-design-system/demo](https://estabeed.github.io/estabeed-design-system/demo/)
