@@ -1,6 +1,6 @@
 # Hello, I am David Esteban
 
-A product designer in London, making complex products clear enough to trust. After fifteen years in brand and graphic design, I now design digital products, with UX research at the heart of the work.
+A product designer in London who makes complicated products easy to find your way around. After fifteen years in brand and graphic design, I now design digital products, with UX research at the heart of the work.
 
 - Portfolio: [estabeed.design](https://estabeed.design)
 - LinkedIn: [linkedin.com/in/estabeed-design](https://www.linkedin.com/in/estabeed-design/)
